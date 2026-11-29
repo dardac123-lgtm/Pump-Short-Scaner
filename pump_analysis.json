@@ -1,9 +1,58 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-11-29T04:02:00.675640+00:00",
-  "minutes_since_previous_analysis": 247.3,
+  "updated_at_utc": "2026-11-29T13:09:31.822923+00:00",
+  "minutes_since_previous_analysis": 547.5,
   "watch_threshold_24h_percent": 30.0,
   "alarm_threshold_24h_percent": 40.0,
   "note": "Wstepne wskazniki; brak niezawodnej czestotliwosci 1m, brak gwarancji kierunku.",
-  "coins": []
+  "coins": [
+    {
+      "symbol": "TAGUSDT",
+      "change_24h_percent": 31.95,
+      "ticker_price": 0.0007305,
+      "observed_at_utc": "2026-11-29T13:09:31.822923+00:00",
+      "state": "POMPA_SLABNIE",
+      "continuation_risk": "OBECNE",
+      "signals": [
+        "malejaca_przewaga_agresywnych_zakupow"
+      ],
+      "near_30m_high": true,
+      "change_5m_percent": 1.07,
+      "change_15m_percent": 3.91,
+      "taker_buy_last_5m_percent": 16.97,
+      "taker_buy_prev_5m_percent": 38.57,
+      "rsi_14_1m": 67.8,
+      "from_30m_high_percent": -0.7,
+      "last_closed_candle_utc": "2026-11-29T13:07:00+00:00",
+      "oi": {
+        "value_contracts": 1975488000.0,
+        "change_15m_percent": null,
+        "change_1h_percent": null
+      },
+      "data_status": "OK"
+    },
+    {
+      "symbol": "EVAAUSDT",
+      "change_24h_percent": 30.17,
+      "ticker_price": 2.758,
+      "observed_at_utc": "2026-11-29T13:09:31.822923+00:00",
+      "state": "POMPA_TRWA",
+      "continuation_risk": "NIEUSTALONE",
+      "signals": [],
+      "near_30m_high": true,
+      "change_5m_percent": 0.63,
+      "change_15m_percent": 2.78,
+      "taker_buy_last_5m_percent": 60.47,
+      "taker_buy_prev_5m_percent": 42.71,
+      "rsi_14_1m": 70.3,
+      "from_30m_high_percent": -0.75,
+      "last_closed_candle_utc": "2026-11-29T13:07:00+00:00",
+      "oi": {
+        "value_contracts": 53016632.0,
+        "change_15m_percent": null,
+        "change_1h_percent": null
+      },
+      "data_status": "OK"
+    }
+  ]
 }
