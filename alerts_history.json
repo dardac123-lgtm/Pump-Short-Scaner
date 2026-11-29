@@ -2062,5 +2062,29 @@
     "price": 1.012,
     "threshold": 40.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "FIGHTUSDT",
+    "detected_at": "2026-11-29T21:15:49.278645+00:00",
+    "change_percent": 251.08,
+    "price": 0.010413,
+    "threshold": 40.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "EVAAUSDT",
+    "detected_at": "2026-11-29T21:15:49.278645+00:00",
+    "change_percent": 155.53,
+    "price": 6.8146,
+    "threshold": 40.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "RAINUSDT",
+    "detected_at": "2026-11-29T21:15:49.278645+00:00",
+    "change_percent": 49.11,
+    "price": 0.0032,
+    "threshold": 40.0,
+    "telegram_sent": true
   }
 ]
