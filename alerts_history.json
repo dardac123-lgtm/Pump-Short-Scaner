@@ -2126,5 +2126,21 @@
     "price": 1.2337,
     "threshold": 40.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "MEMEUSDT",
+    "detected_at": "2026-12-02T15:49:12.762404+00:00",
+    "change_percent": 102.48,
+    "price": 0.0005953,
+    "threshold": 40.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "FIGHTUSDT",
+    "detected_at": "2026-12-02T15:49:12.762404+00:00",
+    "change_percent": 57.09,
+    "price": 0.02297,
+    "threshold": 40.0,
+    "telegram_sent": true
   }
 ]
