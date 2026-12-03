@@ -2142,5 +2142,13 @@
     "price": 0.02297,
     "threshold": 40.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "STRKUSDT",
+    "detected_at": "2026-12-03T17:31:57.491019+00:00",
+    "change_percent": 57.91,
+    "price": 0.0415,
+    "threshold": 40.0,
+    "telegram_sent": true
   }
 ]
