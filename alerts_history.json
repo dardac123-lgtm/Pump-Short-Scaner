@@ -2182,5 +2182,29 @@
     "price": 0.9351,
     "threshold": 40.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "POWERUSDT",
+    "detected_at": "2026-12-05T23:18:47.259708+00:00",
+    "change_percent": 76.62,
+    "price": 0.06694,
+    "threshold": 40.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "TAKEUSDT",
+    "detected_at": "2026-12-05T23:18:47.259708+00:00",
+    "change_percent": 51.39,
+    "price": 0.0606,
+    "threshold": 40.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "UAIUSDT",
+    "detected_at": "2026-12-05T23:18:47.259708+00:00",
+    "change_percent": 50.63,
+    "price": 0.03005,
+    "threshold": 40.0,
+    "telegram_sent": true
   }
 ]
