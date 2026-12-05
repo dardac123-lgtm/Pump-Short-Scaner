@@ -2158,5 +2158,29 @@
     "price": 0.03905,
     "threshold": 40.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "CKBUSDT",
+    "detected_at": "2026-12-05T17:21:24.809718+00:00",
+    "change_percent": 87.52,
+    "price": 0.0017824,
+    "threshold": 40.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "STRKUSDT",
+    "detected_at": "2026-12-05T17:21:24.809718+00:00",
+    "change_percent": 47.66,
+    "price": 0.04886,
+    "threshold": 40.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "OUSDT",
+    "detected_at": "2026-12-05T17:21:24.809718+00:00",
+    "change_percent": 45.22,
+    "price": 0.9351,
+    "threshold": 40.0,
+    "telegram_sent": true
   }
 ]
