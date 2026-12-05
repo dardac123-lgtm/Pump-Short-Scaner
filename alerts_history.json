@@ -2150,5 +2150,13 @@
     "price": 0.0415,
     "threshold": 40.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "UAIUSDT",
+    "detected_at": "2026-12-05T08:26:12.752864+00:00",
+    "change_percent": 58.61,
+    "price": 0.03905,
+    "threshold": 40.0,
+    "telegram_sent": true
   }
 ]
