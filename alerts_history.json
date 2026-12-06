@@ -2206,5 +2206,13 @@
     "price": 0.03005,
     "threshold": 40.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "AVAAIUSDT",
+    "detected_at": "2026-12-06T03:59:57.462486+00:00",
+    "change_percent": 52.17,
+    "price": 0.007878,
+    "threshold": 40.0,
+    "telegram_sent": true
   }
 ]
