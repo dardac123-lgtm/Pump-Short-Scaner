@@ -2214,5 +2214,29 @@
     "price": 0.007878,
     "threshold": 40.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "ESPORTSUSDT",
+    "detected_at": "2026-12-06T21:01:33.075546+00:00",
+    "change_percent": 53.05,
+    "price": 0.009304,
+    "threshold": 40.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "JELLYJELLYUSDT",
+    "detected_at": "2026-12-06T21:01:33.075546+00:00",
+    "change_percent": 45.75,
+    "price": 0.04323,
+    "threshold": 40.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "RAINUSDT",
+    "detected_at": "2026-12-06T21:01:33.075546+00:00",
+    "change_percent": 43.93,
+    "price": 0.002051,
+    "threshold": 40.0,
+    "telegram_sent": true
   }
 ]
