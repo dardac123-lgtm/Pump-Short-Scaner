@@ -2246,5 +2246,29 @@
     "price": 0.2881,
     "threshold": 40.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "PIEVERSEUSDT",
+    "detected_at": "2026-12-07T11:47:06.794255+00:00",
+    "change_percent": 47.88,
+    "price": 4.6173,
+    "threshold": 40.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "ZETAUSDT",
+    "detected_at": "2026-12-07T11:47:06.794255+00:00",
+    "change_percent": 45.74,
+    "price": 0.04126,
+    "threshold": 40.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "SKYAIUSDT",
+    "detected_at": "2026-12-07T11:47:06.794255+00:00",
+    "change_percent": 43.32,
+    "price": 0.0355,
+    "threshold": 40.0,
+    "telegram_sent": true
   }
 ]
