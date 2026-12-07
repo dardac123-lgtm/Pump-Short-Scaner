@@ -2238,5 +2238,13 @@
     "price": 0.002051,
     "threshold": 40.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "ICNTUSDT",
+    "detected_at": "2026-12-07T02:22:39.536378+00:00",
+    "change_percent": 46.32,
+    "price": 0.2881,
+    "threshold": 40.0,
+    "telegram_sent": true
   }
 ]
