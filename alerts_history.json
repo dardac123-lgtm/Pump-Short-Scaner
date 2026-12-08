@@ -2294,5 +2294,21 @@
     "price": 0.06784,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "TRUSTUSDT",
+    "detected_at": "2026-12-08T22:27:50.855312+00:00",
+    "change_percent": 60.23,
+    "price": 0.07135,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "STARUSDT",
+    "detected_at": "2026-12-08T22:27:50.855312+00:00",
+    "change_percent": 57.91,
+    "price": 0.03684,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
