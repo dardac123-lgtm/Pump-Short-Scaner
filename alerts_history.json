@@ -2270,5 +2270,29 @@
     "price": 0.0355,
     "threshold": 40.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "SNXXUSDT",
+    "detected_at": "2026-12-08T11:20:06.223256+00:00",
+    "change_percent": 600.04,
+    "price": 17.193,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "ZETAUSDT",
+    "detected_at": "2026-12-08T11:20:06.223256+00:00",
+    "change_percent": 114.72,
+    "price": 0.08546,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "EDENUSDT",
+    "detected_at": "2026-12-08T11:20:06.223256+00:00",
+    "change_percent": 72.1,
+    "price": 0.06784,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
