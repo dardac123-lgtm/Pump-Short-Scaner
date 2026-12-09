@@ -2318,5 +2318,21 @@
     "price": 0.01771,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "IOTXUSDT",
+    "detected_at": "2026-12-09T21:53:53.363474+00:00",
+    "change_percent": 120.45,
+    "price": 0.004226,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "ALLOUSDT",
+    "detected_at": "2026-12-09T21:53:53.363474+00:00",
+    "change_percent": 51.97,
+    "price": 0.1617,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
