@@ -2310,5 +2310,13 @@
     "price": 0.03684,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "PORTALUSDT",
+    "detected_at": "2026-12-09T06:55:46.778991+00:00",
+    "change_percent": 59.98,
+    "price": 0.01771,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
