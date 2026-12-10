@@ -2334,5 +2334,13 @@
     "price": 0.1617,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "UMAUSDT",
+    "detected_at": "2026-12-10T10:00:29.971296+00:00",
+    "change_percent": 65.54,
+    "price": 0.3147,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
