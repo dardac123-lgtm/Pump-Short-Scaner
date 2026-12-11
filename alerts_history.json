@@ -2358,5 +2358,37 @@
     "price": 0.03723,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "DENTUSDT",
+    "detected_at": "2026-12-11T19:20:32.028074+00:00",
+    "change_percent": 2103.43,
+    "price": 0.001029,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "ATUSDT",
+    "detected_at": "2026-12-11T19:20:32.028074+00:00",
+    "change_percent": 257.16,
+    "price": 0.14915,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "BTWUSDT",
+    "detected_at": "2026-12-11T19:20:32.028074+00:00",
+    "change_percent": 70.83,
+    "price": 4.2454,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "EVAAUSDT",
+    "detected_at": "2026-12-11T19:20:32.028074+00:00",
+    "change_percent": 64.73,
+    "price": 0.7385,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
