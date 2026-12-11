@@ -2342,5 +2342,21 @@
     "price": 0.3147,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "CYPHUSDT",
+    "detected_at": "2026-12-11T03:06:34.666724+00:00",
+    "change_percent": 694.64,
+    "price": 11.26,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "SHELLUSDT",
+    "detected_at": "2026-12-11T03:06:34.666724+00:00",
+    "change_percent": 52.58,
+    "price": 0.03723,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
