@@ -2390,5 +2390,13 @@
     "price": 0.7385,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "RIVERUSDT",
+    "detected_at": "2026-12-12T10:10:43.305995+00:00",
+    "change_percent": 59.66,
+    "price": 1.1738,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
