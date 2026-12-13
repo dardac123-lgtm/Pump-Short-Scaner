@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-12T10:10:43.932770+00:00",
-  "minutes_since_previous_analysis": 890.2,
+  "updated_at_utc": "2026-12-13T01:58:36.534067+00:00",
+  "minutes_since_previous_analysis": 947.9,
   "watch_threshold_24h_percent": 30.0,
   "alarm_threshold_24h_percent": 50.0,
   "note": "Wstepne wskazniki; brak niezawodnej czestotliwosci 1m, brak gwarancji kierunku.",
@@ -10,7 +10,7 @@
       "symbol": "DENTUSDT",
       "change_24h_percent": 2103.43,
       "ticker_price": 0.001029,
-      "observed_at_utc": "2026-12-12T10:10:43.932770+00:00",
+      "observed_at_utc": "2026-12-13T01:58:36.534067+00:00",
       "state": "POMPA_TRWA",
       "continuation_risk": "NIEUSTALONE",
       "signals": [],
@@ -21,7 +21,7 @@
       "taker_buy_prev_5m_percent": null,
       "rsi_14_1m": 50.0,
       "from_30m_high_percent": 0.0,
-      "last_closed_candle_utc": "2026-12-12T10:08:00+00:00",
+      "last_closed_candle_utc": "2026-12-13T01:56:00+00:00",
       "oi": {
         "value_contracts": 1732000.0,
         "change_15m_percent": null,
@@ -30,50 +30,25 @@
       "data_status": "OK"
     },
     {
-      "symbol": "RIVERUSDT",
-      "change_24h_percent": 59.67,
-      "ticker_price": 1.1739,
-      "observed_at_utc": "2026-12-12T10:10:43.932770+00:00",
+      "symbol": "TNSRUSDT",
+      "change_24h_percent": 33.08,
+      "ticker_price": 0.01947,
+      "observed_at_utc": "2026-12-13T01:58:36.534067+00:00",
       "state": "POMPA_SLABNIE",
       "continuation_risk": "OBECNE",
       "signals": [
         "malejaca_przewaga_agresywnych_zakupow"
       ],
       "near_30m_high": true,
-      "change_5m_percent": 2.81,
-      "change_15m_percent": 6.36,
-      "taker_buy_last_5m_percent": 34.77,
-      "taker_buy_prev_5m_percent": 47.67,
-      "rsi_14_1m": 83.6,
-      "from_30m_high_percent": 0.0,
-      "last_closed_candle_utc": "2026-12-12T10:08:00+00:00",
+      "change_5m_percent": 1.89,
+      "change_15m_percent": 4.02,
+      "taker_buy_last_5m_percent": 33.44,
+      "taker_buy_prev_5m_percent": 67.04,
+      "rsi_14_1m": 67.1,
+      "from_30m_high_percent": -1.07,
+      "last_closed_candle_utc": "2026-12-13T01:56:00+00:00",
       "oi": {
-        "value_contracts": 1931827.4,
-        "change_15m_percent": null,
-        "change_1h_percent": null
-      },
-      "data_status": "OK"
-    },
-    {
-      "symbol": "HEIUSDT",
-      "change_24h_percent": 30.56,
-      "ticker_price": 0.05015,
-      "observed_at_utc": "2026-12-12T10:10:43.932770+00:00",
-      "state": "POMPA_SLABNIE",
-      "continuation_risk": "NIEUSTALONE",
-      "signals": [
-        "malejaca_przewaga_agresywnych_zakupow"
-      ],
-      "near_30m_high": true,
-      "change_5m_percent": 0.45,
-      "change_15m_percent": -1.22,
-      "taker_buy_last_5m_percent": 21.89,
-      "taker_buy_prev_5m_percent": 55.19,
-      "rsi_14_1m": 38.2,
-      "from_30m_high_percent": -4.69,
-      "last_closed_candle_utc": "2026-12-12T10:08:00+00:00",
-      "oi": {
-        "value_contracts": 375860690.0,
+        "value_contracts": 796583250.0,
         "change_15m_percent": null,
         "change_1h_percent": null
       },
