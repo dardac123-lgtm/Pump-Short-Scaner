@@ -29,6 +29,14 @@ OI_MAX_SAMPLES_PER_SYMBOL = 360
 OI_MAX_TOTAL_SAMPLES = 5000
 OI_MIN_SAMPLE_INTERVAL_SECONDS = 240
 
+# WEEX occasionally keeps hidden or inactive contracts in the public ticker
+# feed. Their stale last trade can look like a multi-thousand-percent pump even
+# though there is no market to trade. These checks use fields from the same
+# ticker payload and run before an instrument can become an active pump.
+MAX_LAST_REFERENCE_DEVIATION_PERCENT = 25.0
+CHANGE_CONSISTENCY_MIN_TOLERANCE_PERCENT = 1.0
+CHANGE_CONSISTENCY_RELATIVE_TOLERANCE = 0.02
+
 
 def get_json(url, timeout=35):
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
@@ -52,6 +60,47 @@ def safe_number(raw):
         return value if math.isfinite(value) else None
     except (TypeError, ValueError):
         return None
+
+
+def ticker_rejection_reason(ticker, change, price):
+    """Return why a WEEX ticker is not credible enough for an alert."""
+    volume = safe_number(ticker.get("volume"))
+    quote_volume = safe_number(ticker.get("quoteVolume"))
+    if volume is None or quote_volume is None or volume <= 0 or quote_volume <= 0:
+        return "no positive 24h trading volume"
+
+    # Mark/index prices keep moving even when lastPrice is a stale anomalous
+    # print. Reject only a very large divergence so a normal fast market is not
+    # filtered out.
+    references = [
+        value
+        for value in (
+            safe_number(ticker.get("markPrice")),
+            safe_number(ticker.get("indexPrice")),
+        )
+        if value is not None and value > 0
+    ]
+    if references:
+        closest_deviation = min(abs(price / reference - 1) * 100 for reference in references)
+        if closest_deviation > MAX_LAST_REFERENCE_DEVIATION_PERCENT:
+            return f"last price differs from mark/index by {closest_deviation:.2f}%"
+
+    # Detect internally contradictory 24h rows, for example openPrice equal to
+    # lastPrice while priceChangePercent still reports +2100%.
+    open_price = safe_number(ticker.get("openPrice"))
+    if open_price is not None and open_price > 0:
+        implied_change = (price / open_price - 1) * 100
+        tolerance = max(
+            CHANGE_CONSISTENCY_MIN_TOLERANCE_PERCENT,
+            abs(change) * CHANGE_CONSISTENCY_RELATIVE_TOLERANCE,
+        )
+        if abs(implied_change - change) > tolerance:
+            return (
+                "24h change is inconsistent with open/last prices "
+                f"({change:.2f}% vs {implied_change:.2f}%)"
+            )
+
+    return None
 
 
 def get_threshold():
@@ -191,6 +240,11 @@ def main():
         if change_ratio is None or price is None or price <= 0:
             continue
         change = change_ratio * 100  # WEEX supplies a fraction: 0.8 means +80%.
+        rejection = ticker_rejection_reason(ticker, change, price)
+        if rejection:
+            if change >= threshold:
+                print(f"Skipped invalid ticker {symbol}: {rejection}")
+            continue
         if change >= threshold:
             active.add(symbol)
             pumps.append((symbol, change, price))
