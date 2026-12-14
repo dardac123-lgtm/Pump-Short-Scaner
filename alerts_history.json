@@ -2398,5 +2398,21 @@
     "price": 1.1738,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "EDENUSDT",
+    "detected_at": "2026-12-14T05:49:47.285702+00:00",
+    "change_percent": 64.31,
+    "price": 0.14234,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "TAIKOUSDT",
+    "detected_at": "2026-12-14T05:49:47.285702+00:00",
+    "change_percent": 59.43,
+    "price": 0.07058,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
