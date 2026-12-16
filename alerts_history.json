@@ -2414,5 +2414,13 @@
     "price": 1.0638,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "FRAXUSDT",
+    "detected_at": "2026-12-16T07:50:46.087348+00:00",
+    "change_percent": 91.77,
+    "price": 0.31623,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
