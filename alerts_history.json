@@ -2422,5 +2422,13 @@
     "price": 0.31623,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "CLOUSDT",
+    "detected_at": "2026-12-16T18:26:10.508704+00:00",
+    "change_percent": 110.81,
+    "price": 0.06571,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
