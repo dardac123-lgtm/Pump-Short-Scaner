@@ -2430,5 +2430,13 @@
     "price": 0.06571,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "NOTUSDT",
+    "detected_at": "2026-12-17T06:16:56.050416+00:00",
+    "change_percent": 67.19,
+    "price": 0.000371,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
