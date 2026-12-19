@@ -1,33 +1,9 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-18T22:13:27.711639+00:00",
-  "minutes_since_previous_analysis": 229.1,
+  "updated_at_utc": "2026-12-19T01:16:31.867572+00:00",
+  "minutes_since_previous_analysis": 183.1,
   "watch_threshold_24h_percent": 30.0,
   "alarm_threshold_24h_percent": 50.0,
   "note": "Wstepne wskazniki; brak niezawodnej czestotliwosci 1m, brak gwarancji kierunku.",
-  "coins": [
-    {
-      "symbol": "EDENUSDT",
-      "change_24h_percent": 30.21,
-      "ticker_price": 0.07724,
-      "observed_at_utc": "2026-12-18T22:13:27.711639+00:00",
-      "state": "POMPA_TRWA",
-      "continuation_risk": "NIEUSTALONE",
-      "signals": [],
-      "near_30m_high": true,
-      "change_5m_percent": -0.5,
-      "change_15m_percent": 0.75,
-      "taker_buy_last_5m_percent": 51.18,
-      "taker_buy_prev_5m_percent": 52.22,
-      "rsi_14_1m": 46.5,
-      "from_30m_high_percent": -1.56,
-      "last_closed_candle_utc": "2026-12-18T22:11:00+00:00",
-      "oi": {
-        "value_contracts": 223632340.0,
-        "change_15m_percent": null,
-        "change_1h_percent": null
-      },
-      "data_status": "OK"
-    }
-  ]
+  "coins": []
 }
