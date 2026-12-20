@@ -2446,5 +2446,13 @@
     "price": 0.10611,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "SKYAIUSDT",
+    "detected_at": "2026-12-20T20:44:27.895707+00:00",
+    "change_percent": 53.37,
+    "price": 0.11196,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
