@@ -2454,5 +2454,13 @@
     "price": 0.11196,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "HOMEUSDT",
+    "detected_at": "2026-12-21T19:26:09.672830+00:00",
+    "change_percent": 132.18,
+    "price": 0.007151,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
