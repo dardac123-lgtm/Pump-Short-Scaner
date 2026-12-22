@@ -2462,5 +2462,13 @@
     "price": 0.007151,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "龙虾USDT",
+    "detected_at": "2026-12-22T15:25:05.503170+00:00",
+    "change_percent": 53.18,
+    "price": 0.01227,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
