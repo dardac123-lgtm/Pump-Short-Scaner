@@ -2478,5 +2478,13 @@
     "price": 0.1381,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "TOWNSUSDT",
+    "detected_at": "2026-12-23T06:37:34.420750+00:00",
+    "change_percent": 54.05,
+    "price": 0.00082,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
