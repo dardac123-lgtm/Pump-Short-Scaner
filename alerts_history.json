@@ -2486,5 +2486,13 @@
     "price": 0.00082,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "DIAUSDT",
+    "detected_at": "2026-12-23T14:16:31.773766+00:00",
+    "change_percent": 86.33,
+    "price": 0.1854,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
