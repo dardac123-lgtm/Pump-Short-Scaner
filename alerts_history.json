@@ -2494,5 +2494,13 @@
     "price": 0.1854,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "UNITASUSDT",
+    "detected_at": "2026-12-24T17:54:42.334977+00:00",
+    "change_percent": 57.63,
+    "price": 0.0506,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
