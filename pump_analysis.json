@@ -1,9 +1,79 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-25T09:26:05.103588+00:00",
-  "minutes_since_previous_analysis": 411.1,
+  "updated_at_utc": "2026-12-25T16:43:09.688818+00:00",
+  "minutes_since_previous_analysis": 437.1,
   "watch_threshold_24h_percent": 30.0,
   "alarm_threshold_24h_percent": 50.0,
   "note": "Wstepne wskazniki; brak niezawodnej czestotliwosci 1m, brak gwarancji kierunku.",
-  "coins": []
+  "coins": [
+    {
+      "symbol": "CATIUSDT",
+      "change_24h_percent": 47.06,
+      "ticker_price": 0.06284,
+      "observed_at_utc": "2026-12-25T16:43:09.688818+00:00",
+      "state": "POMPA_TRWA",
+      "continuation_risk": "NIEUSTALONE",
+      "signals": [],
+      "near_30m_high": true,
+      "change_5m_percent": 0.06,
+      "change_15m_percent": 2.08,
+      "taker_buy_last_5m_percent": 49.27,
+      "taker_buy_prev_5m_percent": 17.38,
+      "rsi_14_1m": 70.7,
+      "from_30m_high_percent": -0.9,
+      "last_closed_candle_utc": "2026-12-25T16:41:00+00:00",
+      "oi": {
+        "value_contracts": 3144258012.0,
+        "change_15m_percent": null,
+        "change_1h_percent": null
+      },
+      "data_status": "OK"
+    },
+    {
+      "symbol": "GWEIUSDT",
+      "change_24h_percent": 30.67,
+      "ticker_price": 0.01781,
+      "observed_at_utc": "2026-12-25T16:43:09.688818+00:00",
+      "state": "POMPA_TRWA",
+      "continuation_risk": "NIEUSTALONE",
+      "signals": [],
+      "near_30m_high": true,
+      "change_5m_percent": -0.72,
+      "change_15m_percent": -3.47,
+      "taker_buy_last_5m_percent": 45.36,
+      "taker_buy_prev_5m_percent": 27.6,
+      "rsi_14_1m": 31.9,
+      "from_30m_high_percent": -4.71,
+      "last_closed_candle_utc": "2026-12-25T16:41:00+00:00",
+      "oi": {
+        "value_contracts": 5804200.0,
+        "change_15m_percent": null,
+        "change_1h_percent": null
+      },
+      "data_status": "OK"
+    },
+    {
+      "symbol": "PLAYUSDT",
+      "change_24h_percent": 30.6,
+      "ticker_price": 0.008016,
+      "observed_at_utc": "2026-12-25T16:43:09.688818+00:00",
+      "state": "POMPA_TRWA",
+      "continuation_risk": "NIEUSTALONE",
+      "signals": [],
+      "near_30m_high": true,
+      "change_5m_percent": 1.28,
+      "change_15m_percent": -1.26,
+      "taker_buy_last_5m_percent": 48.97,
+      "taker_buy_prev_5m_percent": 50.42,
+      "rsi_14_1m": 43.8,
+      "from_30m_high_percent": -3.15,
+      "last_closed_candle_utc": "2026-12-25T16:41:00+00:00",
+      "oi": {
+        "value_contracts": 58416600.0,
+        "change_15m_percent": null,
+        "change_1h_percent": null
+      },
+      "data_status": "OK"
+    }
+  ]
 }
