@@ -1,9 +1,56 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-27T01:52:49.071468+00:00",
-  "minutes_since_previous_analysis": 195.0,
+  "updated_at_utc": "2026-12-27T07:51:38.785701+00:00",
+  "minutes_since_previous_analysis": 358.8,
   "watch_threshold_24h_percent": 30.0,
   "alarm_threshold_24h_percent": 50.0,
   "note": "Wstepne wskazniki; brak niezawodnej czestotliwosci 1m, brak gwarancji kierunku.",
-  "coins": []
+  "coins": [
+    {
+      "symbol": "MAGMAUSDT",
+      "change_24h_percent": 75.57,
+      "ticker_price": 0.37961,
+      "observed_at_utc": "2026-12-27T07:51:38.785701+00:00",
+      "state": "POMPA_TRWA",
+      "continuation_risk": "NIEUSTALONE",
+      "signals": [],
+      "near_30m_high": true,
+      "change_5m_percent": -0.54,
+      "change_15m_percent": -0.27,
+      "taker_buy_last_5m_percent": 56.03,
+      "taker_buy_prev_5m_percent": 45.1,
+      "rsi_14_1m": 42.3,
+      "from_30m_high_percent": -0.93,
+      "last_closed_candle_utc": "2026-12-27T07:49:00+00:00",
+      "oi": {
+        "value_contracts": 2481460.0,
+        "change_15m_percent": null,
+        "change_1h_percent": null
+      },
+      "data_status": "OK"
+    },
+    {
+      "symbol": "BIGTIMEUSDT",
+      "change_24h_percent": 32.99,
+      "ticker_price": 0.005382,
+      "observed_at_utc": "2026-12-27T07:51:38.785701+00:00",
+      "state": "POMPA_TRWA",
+      "continuation_risk": "NIEUSTALONE",
+      "signals": [],
+      "near_30m_high": true,
+      "change_5m_percent": 0.26,
+      "change_15m_percent": 1.04,
+      "taker_buy_last_5m_percent": 62.45,
+      "taker_buy_prev_5m_percent": 39.36,
+      "rsi_14_1m": 53.4,
+      "from_30m_high_percent": -0.17,
+      "last_closed_candle_utc": "2026-12-27T07:49:00+00:00",
+      "oi": {
+        "value_contracts": 69649847000.0,
+        "change_15m_percent": null,
+        "change_1h_percent": null
+      },
+      "data_status": "OK"
+    }
+  ]
 }

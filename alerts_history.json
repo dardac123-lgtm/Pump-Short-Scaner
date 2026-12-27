@@ -2502,5 +2502,13 @@
     "price": 0.0506,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "MAGMAUSDT",
+    "detected_at": "2026-12-27T07:51:38.027681+00:00",
+    "change_percent": 75.53,
+    "price": 0.37953,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
