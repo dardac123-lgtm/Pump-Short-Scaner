@@ -2526,5 +2526,21 @@
     "price": 0.05729,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "CLOUSDT",
+    "detected_at": "2026-12-29T10:55:48.629491+00:00",
+    "change_percent": 93.79,
+    "price": 0.08176,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "ICNTUSDT",
+    "detected_at": "2026-12-29T10:55:48.629491+00:00",
+    "change_percent": 55.76,
+    "price": 0.3986,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
