@@ -2558,5 +2558,13 @@
     "price": 3.32,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "BANANAUSDT",
+    "detected_at": "2026-12-30T03:46:21.610455+00:00",
+    "change_percent": 51.42,
+    "price": 3.958,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
