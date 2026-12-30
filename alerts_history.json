@@ -2566,5 +2566,21 @@
     "price": 3.958,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "REDUSDT",
+    "detected_at": "2026-12-30T11:17:39.312156+00:00",
+    "change_percent": 97.83,
+    "price": 0.15134,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "ACUUSDT",
+    "detected_at": "2026-12-30T11:17:39.312156+00:00",
+    "change_percent": 51.47,
+    "price": 0.11266,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
