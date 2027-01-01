@@ -1,9 +1,56 @@
 {
   "version": 1,
-  "updated_at_utc": "2027-01-01T00:06:25.431426+00:00",
-  "minutes_since_previous_analysis": 305.7,
+  "updated_at_utc": "2027-01-01T06:36:29.860108+00:00",
+  "minutes_since_previous_analysis": 390.1,
   "watch_threshold_24h_percent": 30.0,
   "alarm_threshold_24h_percent": 50.0,
   "note": "Wstepne wskazniki; brak niezawodnej czestotliwosci 1m, brak gwarancji kierunku.",
-  "coins": []
+  "coins": [
+    {
+      "symbol": "STARUSDT",
+      "change_24h_percent": 54.71,
+      "ticker_price": 0.0511,
+      "observed_at_utc": "2027-01-01T06:36:29.860108+00:00",
+      "state": "POMPA_TRWA",
+      "continuation_risk": "NIEUSTALONE",
+      "signals": [],
+      "near_30m_high": true,
+      "change_5m_percent": 1.08,
+      "change_15m_percent": 0.88,
+      "taker_buy_last_5m_percent": 55.39,
+      "taker_buy_prev_5m_percent": 51.32,
+      "rsi_14_1m": 61.4,
+      "from_30m_high_percent": -0.06,
+      "last_closed_candle_utc": "2027-01-01T06:34:00+00:00",
+      "oi": {
+        "value_contracts": 2055960.0,
+        "change_15m_percent": null,
+        "change_1h_percent": null
+      },
+      "data_status": "OK"
+    },
+    {
+      "symbol": "TRIAUSDT",
+      "change_24h_percent": 31.36,
+      "ticker_price": 0.003255,
+      "observed_at_utc": "2027-01-01T06:36:29.860108+00:00",
+      "state": "POMPA_TRWA",
+      "continuation_risk": "NIEUSTALONE",
+      "signals": [],
+      "near_30m_high": true,
+      "change_5m_percent": 1.23,
+      "change_15m_percent": -2.4,
+      "taker_buy_last_5m_percent": 45.79,
+      "taker_buy_prev_5m_percent": 47.69,
+      "rsi_14_1m": 32.0,
+      "from_30m_high_percent": -2.69,
+      "last_closed_candle_utc": "2027-01-01T06:34:00+00:00",
+      "oi": {
+        "value_contracts": 490117200.0,
+        "change_15m_percent": null,
+        "change_1h_percent": null
+      },
+      "data_status": "OK"
+    }
+  ]
 }

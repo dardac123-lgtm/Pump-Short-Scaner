@@ -2598,5 +2598,13 @@
     "price": 0.05041,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "STARUSDT",
+    "detected_at": "2027-01-01T06:36:29.261685+00:00",
+    "change_percent": 54.8,
+    "price": 0.05113,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
