@@ -1,35 +1,9 @@
 {
   "version": 1,
-  "updated_at_utc": "2026-12-31T19:00:42.948461+00:00",
-  "minutes_since_previous_analysis": 437.3,
+  "updated_at_utc": "2027-01-01T00:06:25.431426+00:00",
+  "minutes_since_previous_analysis": 305.7,
   "watch_threshold_24h_percent": 30.0,
   "alarm_threshold_24h_percent": 50.0,
   "note": "Wstepne wskazniki; brak niezawodnej czestotliwosci 1m, brak gwarancji kierunku.",
-  "coins": [
-    {
-      "symbol": "TRIAUSDT",
-      "change_24h_percent": 43.23,
-      "ticker_price": 0.003164,
-      "observed_at_utc": "2026-12-31T19:00:42.948461+00:00",
-      "state": "POMPA_SLABNIE",
-      "continuation_risk": "NIEUSTALONE",
-      "signals": [
-        "malejaca_przewaga_agresywnych_zakupow"
-      ],
-      "near_30m_high": false,
-      "change_5m_percent": -0.31,
-      "change_15m_percent": -2.3,
-      "taker_buy_last_5m_percent": 37.34,
-      "taker_buy_prev_5m_percent": 68.05,
-      "rsi_14_1m": 47.9,
-      "from_30m_high_percent": -15.25,
-      "last_closed_candle_utc": "2026-12-31T18:58:00+00:00",
-      "oi": {
-        "value_contracts": 492224400.0,
-        "change_15m_percent": null,
-        "change_1h_percent": null
-      },
-      "data_status": "OK"
-    }
-  ]
+  "coins": []
 }
