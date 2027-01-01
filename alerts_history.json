@@ -2606,5 +2606,21 @@
     "price": 0.05113,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "TXUSDT",
+    "detected_at": "2027-01-01T15:18:58.828872+00:00",
+    "change_percent": 133.33,
+    "price": 0.000987,
+    "threshold": 50.0,
+    "telegram_sent": true
+  },
+  {
+    "symbol": "USUSDT",
+    "detected_at": "2027-01-01T15:18:58.828872+00:00",
+    "change_percent": 63.63,
+    "price": 0.003338,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
