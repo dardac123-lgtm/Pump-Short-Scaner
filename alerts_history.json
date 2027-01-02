@@ -2622,5 +2622,13 @@
     "price": 0.003338,
     "threshold": 50.0,
     "telegram_sent": true
+  },
+  {
+    "symbol": "BANUSDT",
+    "detected_at": "2027-01-02T09:05:12.052446+00:00",
+    "change_percent": 55.45,
+    "price": 0.1763,
+    "threshold": 50.0,
+    "telegram_sent": true
   }
 ]
